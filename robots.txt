@@ -1,0 +1,33 @@
+# mathe-gra.github.io – Übungsmaterial (https://mathe-gra.github.io/tools/)
+# Bitte kein Einsammeln für KI-Training oder KI-Suche.
+# Nutzungsvorbehalt für Text- und Data-Mining nach § 44b UrhG / Art. 4 DSM-Richtlinie.
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: PerplexityBot
+User-agent: Meta-ExternalAgent
+User-agent: FacebookBot
+User-agent: Bytespider
+User-agent: Amazonbot
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: AI2Bot
+User-agent: Diffbot
+User-agent: Omgilibot
+User-agent: Timpibot
+User-agent: ImagesiftBot
+User-agent: YouBot
+User-agent: PanguBot
+User-agent: Kangaroo Bot
+User-agent: DuckAssistBot
+Disallow: /
+
+# Alle anderen (Suchmaschinen): Seiten tragen ohnehin „noindex“.
+User-agent: *
+Disallow:
